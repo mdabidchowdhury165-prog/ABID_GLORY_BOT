@@ -11,9 +11,9 @@ WHITE="\033[97m"
 BOLD="\033[1m"
 RESET="\033[0m"
 
-REPO_URL="https://github.com/mdabidchowdhury165-prog/ABID-BR-RANK-GLORY-BOT-.git"
-RAW_BASE="https://raw.githubusercontent.com/mdabidchowdhury165-prog/ABID-BR-RANK-GLORY-BOT-/refs/heads/main"
-APP_DIR="ABID-BR-RANK-GLORY-BOT-"
+REPO_URL="https://github.com/mdabidchowdhury165-prog/ABID_GLORY_BOT.git"
+RAW_BASE="https://raw.githubusercontent.com/mdabidchowdhury165-prog/ABID_GLORY_BOT/refs/heads/main"
+APP_DIR="ABID-GLORY-BOT"
 WHATSAPP_CHANNEL="https://whatsapp.com/channel/0029VbEJujo0gcfHvCPAbV0t"
 COLORS=("$CYAN" "$MAGENTA" "$GREEN" "$YELLOW" "$WHITE")
 
