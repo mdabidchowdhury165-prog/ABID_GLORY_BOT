@@ -1,0 +1,69 @@
+{
+  "admin": {
+    "password": "472e73d796e20aa8ff9059e6316f218e0322548f661ec4dc267507ed66317404",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796497332.1515565
+  },
+  "abid": {
+    "password": "28e51044f4a9cbae2bbd3d8a9d8c902ad1455d42208277ac4a913b003038a3dc",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3106901300",
+        "clan_id": "3106901300",
+        "count": 4,
+        "region": "BD",
+        "at": 1796497388.7063842
+      }
+    ],
+    "created": 1796497332.294614
+  },
+  "abidbb": {
+    "password": "824bb81340ca33bffbd22965b29e90fad40db7f72c7fbd4ba5281503114644ea",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3107766279",
+        "clan_id": "3107766279",
+        "count": 4,
+        "region": "BD",
+        "at": 1796616911.97908
+      }
+    ],
+    "created": 1796616882.4726708
+  },
+  "abiduu": {
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3107869332",
+        "clan_id": "3107869332",
+        "count": 4,
+        "region": "BD",
+        "at": 1796628910.5589545
+      }
+    ],
+    "created": 1796628891.5754178
+  },
+  "abidkkk": {
+    "password": "d7697570462f7562b83e81258de0f1e41832e98072e44c36ec8efec46786e24e",
+    "is_admin": false,
+    "credits": 516,
+    "guilds": [
+      {
+        "guild_id": "3107766279",
+        "clan_id": "3107766279",
+        "count": 4,
+        "region": "BD",
+        "at": 1796675576.9408703
+      }
+    ],
+    "created": 1796675553.4290557
+  }
+}
